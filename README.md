@@ -1,4 +1,4 @@
-<img src="assets/banner.gif" height="200px" width="100%">
+<img src="assets/88e9466df8a3311382b0c553fc468694.jpg" height="280px" width="100%">
 
 <h1 align="center">
   <img src="assets/name-gif-github_20261101_123748_0000.gif" alt="$ Felipe Catarino de Souza" height="100px" width="90%">
@@ -13,7 +13,7 @@
 <tr>
 <td width="40%" valign="center">
 
-<img src="assets/48a0187ad067592dcbf7e3599387f61b.jpg" width="">
+<img src="assets/bc867520cc361331ce6915465e1d17fc.jpg" width="">
 
 </td>
 <td width="50%" valign="center">
@@ -86,7 +86,10 @@ As an Information Technology enthusiast, I have focused my self-directed learnin
 
 ## 🔗 Links and Contact:
 
-<a href="https://fellps018.github.io/Portfolio-Web/" title="Portfólio">![Portfólio](https://img.icons8.com/?size=45&id=vNV6D8NcqAhw&format=png&color=000000)</a> <a href="https://www.linkedin.com/in/felipe-catarino-de-souza-8a0907373" title="Linkedin">![Linkedin](https://img.icons8.com/?size=50&id=xuvGCOXi8Wyg&format=png&color=000000)</a> <a href="mailto:felipe.catarino.dev@gmail.com" title="Gmail">![Gmail](https://img.icons8.com/?size=50&id=P7UIlhbpWzZm&format=png&color=000000)</a> <a href="https://wa.me/5515997238091" title="WhatssApp">![Whats](https://img.icons8.com/?size=50&id=16713&format=png&color=000000)</a>
+[![Linkedin](https://img.shields.io/badge/-linkedin-0a78b5?style=for-the-badge&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/felipe-catarino-de-souza-8a0907373)
+[![Gmail](https://img.shields.io/badge/-gmail-ec493c?style=for-the-badge&logo=&logoColor=white)](mailto:felipe.catarino.dev@gmail.com)
+[![WhatssApp](https://img.shields.io/badge/-WhatssApp-0ab551?style=for-the-badge&logo=Phone&logoColor=white)](https://wa.me/5515997238091)
+[![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=for-the-badge&logo=l&logoColor=white)](https://fellps018.github.io/Portfolio-Web/)
 
 
 ---
