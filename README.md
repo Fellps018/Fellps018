@@ -1,4 +1,3 @@
-<img src="assets/88e9466df8a3311382b0c553fc468694.jpg" height="280px" width="100%">
 
 <h1 align="center">
   <img src="assets/name-gif-github_20261101_123748_0000.gif" alt="$ Felipe Catarino de Souza" height="100px" width="90%">
